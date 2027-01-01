@@ -1,7 +1,25 @@
 {
-  "generated_at": "2026-12-31 12:53",
+  "generated_at": "2027-01-01 09:22",
   "timezone": "Asia/Shanghai",
   "entries": [
+    {
+      "date": "2027-01-01",
+      "kind": "完整版",
+      "file": "https://file.aonote.cn/pdfs/2027-01-01.pdf",
+      "download": "https://file.aonote.cn/pdfs/2027-01-01.pdf?attname=2027-01-01.pdf",
+      "size_bytes": 21312129,
+      "size": "20.3 MB",
+      "pages": 8
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "文章汇总版",
+      "file": "https://file.aonote.cn/pdfs/2027-01-01-article.pdf",
+      "download": "https://file.aonote.cn/pdfs/2027-01-01-article.pdf?attname=2027-01-01-article.pdf",
+      "size_bytes": 835869,
+      "size": "0.8 MB",
+      "pages": 99
+    },
     {
       "date": "2026-12-31",
       "kind": "完整版",
